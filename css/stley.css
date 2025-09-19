@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.div1{
+    width:100% ;
+    height: 60px;
+    background-color: #1A2A80;
+    position: fixed;
+    top: 0;
+}
+.img1{
+    width: 120;
+    height: 60;
+    float: left;
+}
+.links{
+    float: right;
+    list-style:none ;
+    
+}
+.links li {
+    display: inline-block;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.links li a{
+    color: white;
+    text-decoration: none;
+}
+.div2{
+    background-image: url(../img/img/b3.jpeg);
+    height: 200px;width: 200px;
+    background-size: cover;
+    left: 500px;
+    top: 200px;
+    position: absolute;
+}
+.div3{
+    background-image: url(../img/img/bank1.jpeg);
+    height: 200px;width: 200px; 
+    background-size: cover;
+   left: 500px;
+   position: absolute;
+   top: 400px;
+}
+.div2:hover{
+    background-image: url(../img/img/bank1.jpeg);
+   
+}
+.div3:hover{
+      background-image: url(../img/img/b3.jpeg);
+      
+}
+
+
+.div5{
+    background-image: url(../img/img/b4.avif);
+    background-repeat:no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 100%;
+    bottom: 300px;
+    float: left;;    
+}
+.div4{
+    background-color:#1A2A80;
+    width: 700px;
+    height: 150;
+    margin: auto;
+    text-align: center;
+    position: absolute; 
+    top: 600px;
+    left: 300px;}
+   .button1{
+    background-color:#1A2A80;
+    color: white;
+ margin-top: 50px;
+   }
+   .h21{
+    color: white;
+   }
+   body{
+     background-color:#303c7d
+   }
